@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.env
+backend/node_modules/
+backend/data/*.db
+*.log
+.DS_Store
